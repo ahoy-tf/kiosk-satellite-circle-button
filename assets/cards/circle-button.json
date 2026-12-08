@@ -1,0 +1,35 @@
+{
+  "shell": false,
+  "type": "column",
+  "fill": true,
+  "justify": "center",
+  "align": "center",
+  "gap": "=size.gap",
+  "children": [
+    {
+      "type": "box",
+      "width": "=size.disc * config.scale / 100",
+      "height": "=size.disc * config.scale / 100",
+      "radius": "=size.disc * config.scale / 200",
+      "fill": "=config.circle ?? '#D8ACB6'",
+      "align": "center",
+      "animate": true,
+      "child": {
+        "type": "icon",
+        "icon": "=entity.active ? ((config.icon_on ?? '') != '' ? config.icon_on : ((config.icon ?? '') != '' ? config.icon : card.icon)) : ((config.icon_off ?? '') != '' ? config.icon_off : ((config.icon ?? '') != '' ? config.icon : card.icon))",
+        "size": "=size.disc * config.scale / 100 * 0.55",
+        "color": "=entity.unavailable ? skin.inactive : (entity.active ? (config.color_on ?? '#5c2b35') : (config.color_off ?? '#ede8d0'))",
+        "animate": true
+      }
+    },
+    {
+      "type": "text",
+      "text": "=config.label ?? ''",
+      "size": "=size.name",
+      "color": "skin.text",
+      "align": "center",
+      "max_lines": 1,
+      "visible": "=(config.label ?? '') != ''"
+    }
+  ]
+}

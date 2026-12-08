@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "id": "circle-button",
+  "name": "Circle Button",
+  "version": "0.1.0",
+  "minAndroidSdk": 24,
+  "minAppVersion": "2026.12.3",
+  "description": "A circular button for native dashboards in the Bubble Card style: a pastel disc whose icon color and icon change with the entity state.",
+  "author": "ahoy-tf",
+  "license": "Apache-2.0",
+  "capabilities": [
+    "dashboard.card"
+  ],
+  "settings": [],
+  "dashboard": {
+    "cards": [
+      {
+        "key": "circle-button",
+        "name": "Circle",
+        "description": "A circular button whose icon color and icon follow the entity state.",
+        "icon": "mdi:record-circle",
+        "group": "controls",
+        "template": "cards/bubble-button.json",
+        "size": {
+          "columns": 2,
+          "rows": 2
+        },
+        "settings": [
+          {
+            "key": "entity",
+            "type": "entity",
+            "name": "Entity"
+          },
+          {
+            "key": "icon",
+            "type": "icon",
+            "name": "Icon"
+          },
+          {
+            "key": "icon_on",
+            "type": "icon",
+            "name": "Icon when on"
+          },
+          {
+            "key": "icon_off",
+            "type": "icon",
+            "name": "Icon when off"
+          },
+          {
+            "key": "circle",
+            "type": "color",
+            "name": "Button color",
+            "default": "#D8ACB6"
+          },
+          {
+            "key": "color_on",
+            "type": "color",
+            "name": "Icon color when on",
+            "default": "#5c2b35"
+          },
+          {
+            "key": "color_off",
+            "type": "color",
+            "name": "Icon color when off",
+            "default": "#ede8d0"
+          },
+          {
+            "key": "scale",
+            "type": "number",
+            "name": "Button size",
+            "min": 100,
+            "max": 250,
+            "step": 5,
+            "default": 150
+          },
+          {
+            "key": "label",
+            "type": "text",
+            "name": "Label",
+            "placeholder": "None"
+          }
+        ]
+      }
+    ]
+  }
+}
