@@ -21,7 +21,7 @@
         "description": "A circular button whose icon color and icon follow the entity state.",
         "icon": "mdi:record-circle",
         "group": "controls",
-        "template": "cards/bubble-button.json",
+        "template": "cards/circle-button.json",
         "size": {
           "columns": 2,
           "rows": 2
